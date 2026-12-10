@@ -1,5 +1,25 @@
 # 1151VR-HW7-414262351-DPT
 
+- YouTube : <https://youtu.be/sZHf26yREz0?si=3P1RfadhcS2zts5s>
+
+## 專案截圖
+
+### 開始畫面
+
+![開始畫面](readme/image/screenshot1.png)
+
+### 遊戲中：硬幣掉落、接到時冒出 +10
+
+![遊戲中](readme/image/screenshot2.png)
+
+### 時間到：結算畫面與 Scene / Hierarchy
+
+![結算畫面](readme/image/screenshot3.png)
+
+### 產生器參數（CopperFactory 的 Inspector）
+
+![CoinFactory Inspector](readme/image/screenshot4.png)
+
 ## 成品功能
 
 - 3D 專案，主角是 KayKit Adventurers 的 Barbarian 3D 角色（CC0 免費素材），站在草地上。
@@ -32,7 +52,7 @@
 
 ### 2. 建立專案與場景
 
-- Unity 6（6000.x）建立 3D 專案（Universal 3D），場景存成 `Assets/Scenes/GameScene`，Game 視窗 1920×1080。
+- Unity 6（6000.x）建立 3D 專案（Universal 3D），場景是 `Assets/Scenes/SampleScene`。
 - 地面：Plane，Scale (3, 1, 2)，草綠色材質。
 - 相機：Position (0, 2.6, -7)，Rotation (8, 0, 0)，從正面稍微往下看。
 - 3D 角色與硬幣：角色是 KayKit 的 `Barbarian.fbx`（有骨架、T-pose、沒有動畫檔），縮小成 0.7 倍；硬幣是自己用 Blender（Python bpy）製作的 low poly 模型 `GoldCoin.fbx`、`SilverCoin.fbx`、`CopperCoin.fbx`，兩面有金額浮雕。
@@ -75,9 +95,11 @@
 
 | 硬幣 | 金額 | Interval | Speed | Rate | 設計 |
 |---|---|---|---|---|---|
-| 金幣 | $1000 | 3 秒 | 5 | 0.6 | 最值錢，最少、最快，看到就要衝過去 |
-| 銀幣 | $100 | 1.5 秒 | 4 | 0.8 | 中間 |
-| 銅幣 | $10 | 0.7 秒 | 3 | 1.0 | 最多、最慢，隨手就能接 |
+| 金幣 | $1000 | 3 秒 | 3 | 0.61 | 最值錢，間隔最久、機率最低，掉得最少，看到就要衝過去 |
+| 銀幣 | $100 | 1.5 秒 | 4 | 0.86 | 掉得最快，數量中等 |
+| 銅幣 | $10 | 0.7 秒 | 3 | 1.0 | 每次都會產生、數量最多，隨手就能接 |
+
+每個硬幣的速度還會再隨機加減 0.5（Speed Random），所以同一種硬幣也會有快有慢。
 
 ### 6. UI
 
