@@ -1,13 +1,5 @@
 # 1151VR-HW7-414262351-DPT
 
-- YouTube : <你的YouTube連結>
-- GitHub : <https://github.com/cheese91383/1151VR-HW7-414262351-DPT>
-
-![screenshot1](readme/image/screenshot1.png)
-![screenshot2](readme/image/screenshot2.png)
-![screenshot3](readme/image/screenshot3.png)
-![screenshot4](readme/image/screenshot4.png)
-
 ## 成品功能
 
 - 3D 專案，主角是 KayKit Adventurers 的 Barbarian 3D 角色（CC0 免費素材），站在草地上。
@@ -44,8 +36,6 @@
 - 地面：Plane，Scale (3, 1, 2)，草綠色材質。
 - 相機：Position (0, 2.6, -7)，Rotation (8, 0, 0)，從正面稍微往下看。
 - 3D 角色與硬幣：角色是 KayKit 的 `Barbarian.fbx`（有骨架、T-pose、沒有動畫檔），縮小成 0.7 倍；硬幣是自己用 Blender（Python bpy）製作的 low poly 模型 `GoldCoin.fbx`、`SilverCoin.fbx`、`CopperCoin.fbx`，兩面有金額浮雕。
-
-![models](readme/image/models.png)
 
 ### 3. 角色與碰撞設定
 
@@ -96,9 +86,3 @@
 - `Timer`（右上）：顯示 `Time: 60`，剩 10 秒變紅色。
 - 開始畫面、結算畫面、+1000 飄字由 GameDirector 的 OnGUI 畫出。
 
-## 上傳 GitHub
-
-- GitHub 建立 public repository `1151VR-HW7-414262351-DPT`，.gitignore 選 Unity。
-- 上傳專案的 `Assets`、`Packages`、`ProjectSettings` 資料夾和 README.md、readme 資料夾（截圖）。
-- Settings > Collaborators 加入 cchu.fju@gmail.com。
-- 用 Xbox Game Bar（Win + Alt + R）錄製遊玩畫面，上傳到 YouTube。
